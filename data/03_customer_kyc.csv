@@ -1,0 +1,11 @@
+customer_id,full_name,date_of_birth,pan_number,phone,email,city,state,residential_address,id_document_type,id_expiry_date,kyc_verification_status,name_match_score
+CUST-501,Aarav Sharma,1989-04-12,ABCPS1234F,+91-9820112233,aarav.sharma@example.com,Mumbai,Maharashtra,"Flat 402, Sea Breeze Apts, Andheri West, Mumbai 400053",PAN & Aadhaar,N/A,VERIFIED,1.0
+CUST-502,Priya Nair,1993-08-25,BCGPN5678K,+91-9845098765,priya.nair@example.com,Bengaluru,Karnataka,"22, Indiranagar 2nd Stage, Bengaluru 560038",PAN & Passport,2031-05-14,VERIFIED,1.0
+CUST-503,Rohan Verma,1991-11-03,DEKPV9012M,+91-9811223344,rohan.verma@example.com,Delhi,Delhi,"B-14, Lajpat Nagar II, New Delhi 110024",PAN & Aadhaar,N/A,VERIFIED,1.0
+CUST-504,Siddharth Chatterjee,1986-02-19,FGSPC3456R,+91-9830011223,s.chatterjee@example.com,Kolkata,West Bengal,"18A, Ballygunge Circular Rd, Kolkata 700019",PAN & Voter ID,N/A,MINOR_MISMATCH,0.92
+CUST-505,Ananya Deshmukh,1995-07-08,HIJPD7890L,+91-9823044556,ananya.d@example.com,Pune,Maharashtra,"Flat 101, Green Park, Baner, Pune 411045",PAN & Aadhaar,N/A,VERIFIED,1.0
+CUST-506,Vikramaditya Singh,1984-09-30,KLMPS2345T,+91-9829066778,vikram.singh@example.com,Jaipur,Rajasthan,"14, Civil Lines, Jaipur 302006",PAN & Passport,2029-12-01,VERIFIED,1.0
+CUST-507,Meera Krishnan,1990-01-14,NOPPK6789V,+91-9840033445,meera.k@example.com,Chennai,Tamil Nadu,"56, Adyar Main Road, Chennai 600020",PAN & Aadhaar,N/A,VERIFIED,1.0
+CUST-508,Karthik Reddy,1992-06-21,QRSPD1122W,+91-9848055667,karthik.r@example.com,Hyderabad,Telangana,"Plot 9, Madhapur, Hyderabad 500081",PAN & Aadhaar,N/A,VERIFIED,1.0
+CUST-509,Neha Gupta,1994-03-11,STUPG3344Y,+91-9810077889,neha.gupta@example.com,Noida,Uttar Pradesh,"Tower C-704, Sector 62, Noida 201309",Passport,2026-08-15,EXPIRED_ID,1.0
+CUST-510,Arjun Malhotra,2001-12-05,VWXPM5566Z,+91-9871199001,arjun.m@example.com,Gurugram,Haryana,"DLF Phase 3, U-Block, Gurugram 122002",PAN & Aadhaar,N/A,VERIFIED,1.0

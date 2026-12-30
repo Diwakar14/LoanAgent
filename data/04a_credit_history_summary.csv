@@ -1,0 +1,11 @@
+customer_id,bureau,report_date,credit_score,total_tradelines,active_tradelines,closed_tradelines,total_revolving_limit_inr,total_revolving_balance_inr,credit_utilization_ratio,late_payments_last_12m,dpd_90_plus_accounts_24m,write_offs_or_settled_36m,hard_inquiries_last_6m
+CUST-501,CIBIL,2026-12-28,792,4,3,1,800000,144000,0.18,0,0,0,1
+CUST-502,CIBIL,2026-12-28,768,3,3,0,350000,84000,0.24,0,0,0,1
+CUST-503,CIBIL,2026-12-28,578,4,3,1,200000,182000,0.91,4,1,0,6
+CUST-504,CIBIL,2026-12-28,715,3,3,0,500000,210000,0.42,0,0,0,2
+CUST-505,CIBIL,2026-12-28,662,3,3,0,250000,195000,0.78,1,0,0,5
+CUST-506,CIBIL,2026-12-28,738,4,4,0,600000,210000,0.35,0,0,0,2
+CUST-507,CIBIL,2026-12-28,645,3,2,0,150000,52000,0.35,0,0,1,1
+CUST-508,CIBIL,2026-12-28,782,4,3,1,700000,147000,0.21,0,0,0,0
+CUST-509,CIBIL,2026-12-28,755,2,2,0,400000,60000,0.15,0,0,0,1
+CUST-510,CIBIL,2026-12-28,702,2,1,1,50000,15000,0.3,0,0,0,2

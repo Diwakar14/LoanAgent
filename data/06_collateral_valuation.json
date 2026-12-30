@@ -1,0 +1,37 @@
+[
+  {
+    "application_id": "APP-2026-1001",
+    "collateral_type": "Residential Property",
+    "estimated_market_value_inr": 6000000,
+    "ltv_ratio_pct": 75.0,
+    "legal_title_status": "VERIFIED"
+  },
+  {
+    "application_id": "APP-2026-1004",
+    "collateral_type": "Vehicle (SUV)",
+    "estimated_market_value_inr": 1150000,
+    "ltv_ratio_pct": 78.26,
+    "legal_title_status": "VERIFIED"
+  },
+  {
+    "application_id": "APP-2026-1006",
+    "collateral_type": "Residential Property",
+    "estimated_market_value_inr": 8000000,
+    "ltv_ratio_pct": 75.0,
+    "legal_title_status": "VERIFIED"
+  },
+  {
+    "application_id": "APP-2026-1007",
+    "collateral_type": "Vehicle (Sedan)",
+    "estimated_market_value_inr": 820000,
+    "ltv_ratio_pct": 79.27,
+    "legal_title_status": "VERIFIED"
+  },
+  {
+    "application_id": "APP-2026-1008",
+    "collateral_type": "Vehicle (EV)",
+    "estimated_market_value_inr": 1050000,
+    "ltv_ratio_pct": 76.19,
+    "legal_title_status": "VERIFIED"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "application_id": "APP-2026-1001",
+    "customer_id": "CUST-501",
+    "verified_avg_monthly_income_inr": 162000,
+    "existing_monthly_emis_inr": 15000,
+    "avg_monthly_bank_balance_inr": 320000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 33.37
+  },
+  {
+    "application_id": "APP-2026-1002",
+    "customer_id": "CUST-502",
+    "verified_avg_monthly_income_inr": 84500,
+    "existing_monthly_emis_inr": 8000,
+    "avg_monthly_bank_balance_inr": 145000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 28.9
+  },
+  {
+    "application_id": "APP-2026-1003",
+    "customer_id": "CUST-503",
+    "verified_avg_monthly_income_inr": 52000,
+    "existing_monthly_emis_inr": 18000,
+    "avg_monthly_bank_balance_inr": 12000,
+    "inward_cheque_or_emi_bounces_6m": 3,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 61.09
+  },
+  {
+    "application_id": "APP-2026-1004",
+    "customer_id": "CUST-504",
+    "verified_avg_monthly_income_inr": 94000,
+    "existing_monthly_emis_inr": 20000,
+    "avg_monthly_bank_balance_inr": 110000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": true,
+    "calculated_dti_pct_with_new_emi": 41.34
+  },
+  {
+    "application_id": "APP-2026-1005",
+    "customer_id": "CUST-505",
+    "verified_avg_monthly_income_inr": 61000,
+    "existing_monthly_emis_inr": 10000,
+    "avg_monthly_bank_balance_inr": 45000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 39.73
+  },
+  {
+    "application_id": "APP-2026-1006",
+    "customer_id": "CUST-506",
+    "verified_avg_monthly_income_inr": 138000,
+    "existing_monthly_emis_inr": 45000,
+    "avg_monthly_bank_balance_inr": 190000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 76.06
+  },
+  {
+    "application_id": "APP-2026-1007",
+    "customer_id": "CUST-507",
+    "verified_avg_monthly_income_inr": 90000,
+    "existing_monthly_emis_inr": 5000,
+    "avg_monthly_bank_balance_inr": 85000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 20.83
+  },
+  {
+    "application_id": "APP-2026-1008",
+    "customer_id": "CUST-508",
+    "verified_avg_monthly_income_inr": 148000,
+    "existing_monthly_emis_inr": 46000,
+    "avg_monthly_bank_balance_inr": 210000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 42.35
+  },
+  {
+    "application_id": "APP-2026-1009",
+    "customer_id": "CUST-509",
+    "verified_avg_monthly_income_inr": 109000,
+    "existing_monthly_emis_inr": 12000,
+    "avg_monthly_bank_balance_inr": 160000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 21.75
+  },
+  {
+    "application_id": "APP-2026-1010",
+    "customer_id": "CUST-510",
+    "verified_avg_monthly_income_inr": 21500,
+    "existing_monthly_emis_inr": 0,
+    "avg_monthly_bank_balance_inr": 6000,
+    "inward_cheque_or_emi_bounces_6m": 0,
+    "large_cash_deposit_flag_30d": false,
+    "calculated_dti_pct_with_new_emi": 44.44
+  }
+]

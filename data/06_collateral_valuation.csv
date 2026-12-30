@@ -1,0 +1,6 @@
+application_id,collateral_type,estimated_market_value_inr,ltv_ratio_pct,legal_title_status
+APP-2026-1001,Residential Property,6000000,75.0,VERIFIED
+APP-2026-1004,Vehicle (SUV),1150000,78.26,VERIFIED
+APP-2026-1006,Residential Property,8000000,75.0,VERIFIED
+APP-2026-1007,Vehicle (Sedan),820000,79.27,VERIFIED
+APP-2026-1008,Vehicle (EV),1050000,76.19,VERIFIED

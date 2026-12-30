@@ -1,0 +1,11 @@
+application_id,customer_id,expected_decision,decision_rationale
+APP-2026-1001,CUST-501,APPROVED,"Strong credit score (792), 4 clean tradelines (1 closed auto loan, 1 active auto loan, 2 credit cards), low DTI (33.37%), verified KYC & income, LTV 75% <= 80%."
+APP-2026-1002,CUST-502,APPROVED,"Prime credit score (768), 3 clean tradelines with 0 DPD, DTI 28.9% <= 40%, income matches bank statements."
+APP-2026-1003,CUST-503,REJECTED,"Credit score (578) < 620, 90+ DPD on Personal Loan (TL-503-02) in last 24m, maxed-out credit cards (91% util), 3 cheque bounces (>2), high DTI (61.09%)."
+APP-2026-1004,CUST-504,MANUAL_REVIEW,"Minor KYC spelling variation (Sidharth vs Siddharth), declared vs verified income variance > 15% (21.7%), large cash deposit flag, clean tradelines."
+APP-2026-1005,CUST-505,MANUAL_REVIEW,"Sub-prime credit score (662), revolving utilization 78% across 2 credit cards, 1 recent 30 DPD late payment, 5 hard inquiries in 6m (>4)."
+APP-2026-1006,CUST-506,REJECTED,"Multiple active obligations (Home Loan + Auto Loan = 45,000 EMI) plus proposed EMI (59,966.92) push DTI to 76.06% (>50% automatic rejection)."
+APP-2026-1007,CUST-507,REJECTED,"Historical Credit Card tradeline (TL-507-02) shows 'WRITTEN_OFF' status in 2025 (within last 36 months), triggering automatic rejection."
+APP-2026-1008,CUST-508,APPROVED,"DTI is 42.35% (between 40-50%), accepted because credit score is 782 (>=720) with spotless repayment across 4 tradelines; LTV 76.19% <= 85%."
+APP-2026-1009,CUST-509,MANUAL_REVIEW,Passport expired on 2026-08-15; requires fresh KYC upload despite strong credit profile (755) & clean tradelines.
+APP-2026-1010,CUST-510,REJECTED,"Thin credit file (1 new credit card + 1 closed consumer durable loan), net income (21,500) < 25,000 minimum, employment tenure (3m) < 6m minimum."
