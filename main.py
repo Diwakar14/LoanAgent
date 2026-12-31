@@ -108,7 +108,7 @@ def parse_heading(
 
 
 def emit_chunk(
-    chunks: list[str],
+    chunks,
     heading_path: list[tuple[int, str]],
     body: list[str],
 ) -> None:
@@ -119,7 +119,12 @@ def emit_chunk(
         return
 
     chunk = "\n".join(part for part in (breadcrumb, text) if part)
-    chunks.append(chunk)
+    chunks.append({
+        "chunk":chunk,
+        "breadcrumb":breadcrumb,
+        "content": text,
+        "heading_path": [title for _, title in heading_path],
+    })
 
 
 def page_blocks(page):
