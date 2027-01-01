@@ -1,0 +1,173 @@
+[
+  {
+    "chunk": "1. Eligibility & KYC Verification / Applicant Age\nApplicant Age : Minimum 21 years at application; maximum 65 years at loan maturity (70 years for self-employed professionals).",
+    "breadcrumb": "1. Eligibility & KYC Verification / Applicant Age",
+    "content": "Applicant Age : Minimum 21 years at application; maximum 65 years at loan maturity (70 years for self-employed professionals).",
+    "heading_path": ["1. Eligibility & KYC Verification", "Applicant Age"]
+  },
+  {
+    "chunk": "1. Eligibility & KYC Verification / KYC Match Rule\nKYC Match Rule : Full Name, Date of Birth (DOB), and PAN/National ID must match across the Loan Application, ID Document, and Bank Statement. Minor spelling variations (up to 1 character) require a manual review flag ( MANUAL_REVIEW ). Complete mismatch results in immediate REJECTED .",
+    "breadcrumb": "1. Eligibility & KYC Verification / KYC Match Rule",
+    "content": "KYC Match Rule : Full Name, Date of Birth (DOB), and PAN/National ID must match across the Loan Application, ID Document, and Bank Statement. Minor spelling variations (up to 1 character) require a manual review flag ( MANUAL_REVIEW ). Complete mismatch results in immediate REJECTED .",
+    "heading_path": ["1. Eligibility & KYC Verification", "KYC Match Rule"]
+  },
+  {
+    "chunk": "1. Eligibility & KYC Verification / KYC Status\nKYC Status : Documents must be VERIFIED and non-expired. Expired ID documents trigger MANUAL_REVIEW (pending fresh upload) or REJECTED .",
+    "breadcrumb": "1. Eligibility & KYC Verification / KYC Status",
+    "content": "KYC Status : Documents must be VERIFIED and non-expired. Expired ID documents trigger MANUAL_REVIEW (pending fresh upload) or REJECTED .",
+    "heading_path": ["1. Eligibility & KYC Verification", "KYC Status"]
+  },
+  {
+    "chunk": "1. Eligibility & KYC Verification / Address Verification\nAddress Verification : Current residential address on the application must match either the ID proof or recent utility bill / bank statement.",
+    "breadcrumb": "1. Eligibility & KYC Verification / Address Verification",
+    "content": "Address Verification : Current residential address on the application must match either the ID proof or recent utility bill / bank statement.",
+    "heading_path": [
+      "1. Eligibility & KYC Verification",
+      "Address Verification"
+    ]
+  },
+  {
+    "chunk": "2. Credit Score & Credit History Policy / Minimum Credit Score (CIBIL/Equifax equivalent)\nMinimum Credit Score (CIBIL/Equifax equivalent) : 750 and above : Prime tier — Eligible for standard approval and lowest interest rates. 680 to 749 : Standard tier — Eligible for approval if DTI <= 45% and no recent delinquencies. 620 to 679 : Sub-prime / High Risk — Requires MANUAL_REVIEW ; maximum loan amount capped at 3x annual income or lower; collateral may be required. Below 620 : Automatic REJECTED (except secured loans with >50% LTV buffer, which are rare and need VP sign-off).",
+    "breadcrumb": "2. Credit Score & Credit History Policy / Minimum Credit Score (CIBIL/Equifax equivalent)",
+    "content": "Minimum Credit Score (CIBIL/Equifax equivalent) : 750 and above : Prime tier — Eligible for standard approval and lowest interest rates. 680 to 749 : Standard tier — Eligible for approval if DTI <= 45% and no recent delinquencies. 620 to 679 : Sub-prime / High Risk — Requires MANUAL_REVIEW ; maximum loan amount capped at 3x annual income or lower; collateral may be required. Below 620 : Automatic REJECTED (except secured loans with >50% LTV buffer, which are rare and need VP sign-off).",
+    "heading_path": [
+      "2. Credit Score & Credit History Policy",
+      "Minimum Credit Score (CIBIL/Equifax equivalent)"
+    ]
+  },
+  {
+    "chunk": "2. Credit Score & Credit History Policy / Tradeline & Delinquency Rules (Across ALL bureau accounts)\nTradeline & Delinquency Rules (Across ALL bureau accounts) : Any 90+ DPD (Days Past Due) in the last 24 months on any tradeline: Automatic REJECTED . Any active 30-60 DPD or more than 2 late payments in the last 12 months across tradelines: MANUAL_REVIEW . Active Write-off or Settled account in the last 36 months: Automatic REJECTED .",
+    "breadcrumb": "2. Credit Score & Credit History Policy / Tradeline & Delinquency Rules (Across ALL bureau accounts)",
+    "content": "Tradeline & Delinquency Rules (Across ALL bureau accounts) : Any 90+ DPD (Days Past Due) in the last 24 months on any tradeline: Automatic REJECTED . Any active 30-60 DPD or more than 2 late payments in the last 12 months across tradelines: MANUAL_REVIEW . Active Write-off or Settled account in the last 36 months: Automatic REJECTED .",
+    "heading_path": [
+      "2. Credit Score & Credit History Policy",
+      "Tradeline & Delinquency Rules (Across ALL bureau accounts)"
+    ]
+  },
+  {
+    "chunk": "2. Credit Score & Credit History Policy / Credit Utilization Ratio\nCredit Utilization Ratio : Calculated across all revolving credit lines (Credit Cards / Overdrafts). Ideal: <= 30%. Warning threshold: > 70% triggers MANUAL_REVIEW due to credit hunger/liquidity stress.",
+    "breadcrumb": "2. Credit Score & Credit History Policy / Credit Utilization Ratio",
+    "content": "Credit Utilization Ratio : Calculated across all revolving credit lines (Credit Cards / Overdrafts). Ideal: <= 30%. Warning threshold: > 70% triggers MANUAL_REVIEW due to credit hunger/liquidity stress.",
+    "heading_path": [
+      "2. Credit Score & Credit History Policy",
+      "Credit Utilization Ratio"
+    ]
+  },
+  {
+    "chunk": "2. Credit Score & Credit History Policy / Hard Inquiries\nHard Inquiries : More than 4 hard inquiries in the last 6 months flags MANUAL_REVIEW .",
+    "breadcrumb": "2. Credit Score & Credit History Policy / Hard Inquiries",
+    "content": "Hard Inquiries : More than 4 hard inquiries in the last 6 months flags MANUAL_REVIEW .",
+    "heading_path": [
+      "2. Credit Score & Credit History Policy",
+      "Hard Inquiries"
+    ]
+  },
+  {
+    "chunk": "3. Income, Employment & Debt-to-Income (DTI) / Employment Stability\nEmployment Stability : Salaried: Minimum 12 months total work experience and 6 months in current organization. Self-Employed: Minimum 24 months business vintage with verified ITR/tax filings.",
+    "breadcrumb": "3. Income, Employment & Debt-to-Income (DTI) / Employment Stability",
+    "content": "Employment Stability : Salaried: Minimum 12 months total work experience and 6 months in current organization. Self-Employed: Minimum 24 months business vintage with verified ITR/tax filings.",
+    "heading_path": [
+      "3. Income, Employment & Debt-to-Income (DTI)",
+      "Employment Stability"
+    ]
+  },
+  {
+    "chunk": "3. Income, Employment & Debt-to-Income (DTI) / Minimum Monthly Net Income\nMinimum Monthly Net Income : Personal Loan: INR 25,000 / month. Auto Loan: INR 30,000 / month. Home Loan: INR 50,000 / month.",
+    "breadcrumb": "3. Income, Employment & Debt-to-Income (DTI) / Minimum Monthly Net Income",
+    "content": "Minimum Monthly Net Income : Personal Loan: INR 25,000 / month. Auto Loan: INR 30,000 / month. Home Loan: INR 50,000 / month.",
+    "heading_path": [
+      "3. Income, Employment & Debt-to-Income (DTI)",
+      "Minimum Monthly Net Income"
+    ]
+  },
+  {
+    "chunk": "3. Income, Employment & Debt-to-Income (DTI) / Bank Statement & Salary Verification\nBank Statement & Salary Verification : Declared monthly income must be within ±15% of the average monthly salary/business credits observed in the last 6 months of bank statements. Variance > 15% triggers MANUAL_REVIEW . Average Monthly Balance (AMB) must cover at least 1.5x the proposed EMI. More than 2 EMI/cheque bounces (inward returns) in the last 6 months: Automatic REJECTED .",
+    "breadcrumb": "3. Income, Employment & Debt-to-Income (DTI) / Bank Statement & Salary Verification",
+    "content": "Bank Statement & Salary Verification : Declared monthly income must be within ±15% of the average monthly salary/business credits observed in the last 6 months of bank statements. Variance > 15% triggers MANUAL_REVIEW . Average Monthly Balance (AMB) must cover at least 1.5x the proposed EMI. More than 2 EMI/cheque bounces (inward returns) in the last 6 months: Automatic REJECTED .",
+    "heading_path": [
+      "3. Income, Employment & Debt-to-Income (DTI)",
+      "Bank Statement & Salary Verification"
+    ]
+  },
+  {
+    "chunk": "3. Income, Employment & Debt-to-Income (DTI) / Debt-to-Income (DTI) Ratio (including proposed new EMI)\nDebt-to-Income (DTI) Ratio (including proposed new EMI): Calculate: DTI = (Existing Monthly EMIs + Proposed EMI) / Verified Net Monthly Income <= 40% : Ideal / Green. 40.01% to 50% : Acceptable only if Credit Score >= 720; otherwise MANUAL_REVIEW . > 50% : Automatic REJECTED (insufficient repayment capacity).",
+    "breadcrumb": "3. Income, Employment & Debt-to-Income (DTI) / Debt-to-Income (DTI) Ratio (including proposed new EMI)",
+    "content": "Debt-to-Income (DTI) Ratio (including proposed new EMI): Calculate: DTI = (Existing Monthly EMIs + Proposed EMI) / Verified Net Monthly Income <= 40% : Ideal / Green. 40.01% to 50% : Acceptable only if Credit Score >= 720; otherwise MANUAL_REVIEW . > 50% : Automatic REJECTED (insufficient repayment capacity).",
+    "heading_path": [
+      "3. Income, Employment & Debt-to-Income (DTI)",
+      "Debt-to-Income (DTI) Ratio (including proposed new EMI)"
+    ]
+  },
+  {
+    "chunk": "4. Loan Type Specific Caps & Collateral / Personal Loan (Unsecured)\nPersonal Loan (Unsecured) : Max loan amount: 20x verified net monthly income (capped at INR 15,00,000). Standard Tenure: 12 to 60 months.",
+    "breadcrumb": "4. Loan Type Specific Caps & Collateral / Personal Loan (Unsecured)",
+    "content": "Personal Loan (Unsecured) : Max loan amount: 20x verified net monthly income (capped at INR 15,00,000). Standard Tenure: 12 to 60 months.",
+    "heading_path": [
+      "4. Loan Type Specific Caps & Collateral",
+      "Personal Loan (Unsecured)"
+    ]
+  },
+  {
+    "chunk": "4. Loan Type Specific Caps & Collateral / Auto Loan (Secured)\nAuto Loan (Secured) : Max Loan-to-Value (LTV): 85% of vehicle ex-showroom price. Standard Tenure: 12 to 84 months.",
+    "breadcrumb": "4. Loan Type Specific Caps & Collateral / Auto Loan (Secured)",
+    "content": "Auto Loan (Secured) : Max Loan-to-Value (LTV): 85% of vehicle ex-showroom price. Standard Tenure: 12 to 84 months.",
+    "heading_path": [
+      "4. Loan Type Specific Caps & Collateral",
+      "Auto Loan (Secured)"
+    ]
+  },
+  {
+    "chunk": "4. Loan Type Specific Caps & Collateral / Home Loan (Secured)\nHome Loan (Secured) : Max LTV: 80% of registered property value (85% for loans <= INR 30,00,000). Collateral valuation and clear legal title report are mandatory ( VERIFIED ). Standard Tenure: 60 to 300 months.",
+    "breadcrumb": "4. Loan Type Specific Caps & Collateral / Home Loan (Secured)",
+    "content": "Home Loan (Secured) : Max LTV: 80% of registered property value (85% for loans <= INR 30,00,000). Collateral valuation and clear legal title report are mandatory ( VERIFIED ). Standard Tenure: 60 to 300 months.",
+    "heading_path": [
+      "4. Loan Type Specific Caps & Collateral",
+      "Home Loan (Secured)"
+    ]
+  },
+  {
+    "chunk": "5. Fraud & Risk Flags / Multiple applications from the same device/IP or identical phone number across different PANs\nMultiple applications from the same device/IP or identical phone number across different PANs: REJECTED (Fraud alert).",
+    "breadcrumb": "5. Fraud & Risk Flags / Multiple applications from the same device/IP or identical phone number across different PANs",
+    "content": "Multiple applications from the same device/IP or identical phone number across different PANs: REJECTED (Fraud alert).",
+    "heading_path": [
+      "5. Fraud & Risk Flags",
+      "Multiple applications from the same device/IP or identical phone number across different PANs"
+    ]
+  },
+  {
+    "chunk": "5. Fraud & Risk Flags / Round-tripping transactions or sudden large unexplained cash deposits within 30 days prior to application\nRound-tripping transactions or sudden large unexplained cash deposits within 30 days prior to application: MANUAL_REVIEW .",
+    "breadcrumb": "5. Fraud & Risk Flags / Round-tripping transactions or sudden large unexplained cash deposits within 30 days prior to application",
+    "content": "Round-tripping transactions or sudden large unexplained cash deposits within 30 days prior to application: MANUAL_REVIEW .",
+    "heading_path": [
+      "5. Fraud & Risk Flags",
+      "Round-tripping transactions or sudden large unexplained cash deposits within 30 days prior to application"
+    ]
+  },
+  {
+    "chunk": "5. Fraud & Risk Flags / Any mismatch between Employment Status and Bank Statement narrations\nAny mismatch between Employment Status and Bank Statement narrations: MANUAL_REVIEW or REJECTED .",
+    "breadcrumb": "5. Fraud & Risk Flags / Any mismatch between Employment Status and Bank Statement narrations",
+    "content": "Any mismatch between Employment Status and Bank Statement narrations: MANUAL_REVIEW or REJECTED .",
+    "heading_path": [
+      "5. Fraud & Risk Flags",
+      "Any mismatch between Employment Status and Bank Statement narrations"
+    ]
+  },
+  {
+    "chunk": "6. Final Decision Matrix / APPROVED\nAPPROVED : All mandatory KYC, Credit Score, DTI, Income Verification, and Policy rules pass with zero red flags.",
+    "breadcrumb": "6. Final Decision Matrix / APPROVED",
+    "content": "APPROVED : All mandatory KYC, Credit Score, DTI, Income Verification, and Policy rules pass with zero red flags.",
+    "heading_path": ["6. Final Decision Matrix", "APPROVED"]
+  },
+  {
+    "chunk": "6. Final Decision Matrix / MANUAL_REVIEW\nMANUAL_REVIEW : Borderline credit score (620-679), DTI between 40-50% with score < 720, minor KYC name discrepancy, income variance > 15%, high credit utilization (>70%), or >4 recent inquiries.",
+    "breadcrumb": "6. Final Decision Matrix / MANUAL_REVIEW",
+    "content": "MANUAL_REVIEW : Borderline credit score (620-679), DTI between 40-50% with score < 720, minor KYC name discrepancy, income variance > 15%, high credit utilization (>70%), or >4 recent inquiries.",
+    "heading_path": ["6. Final Decision Matrix", "MANUAL_REVIEW"]
+  },
+  {
+    "chunk": "6. Final Decision Matrix / REJECTED\nREJECTED : Credit score < 620, DTI > 50%, severe KYC mismatch, 90+ DPD / write-off, >2 bank bounces in 6 months, or insufficient income/employment stability.",
+    "breadcrumb": "6. Final Decision Matrix / REJECTED",
+    "content": "REJECTED : Credit score < 620, DTI > 50%, severe KYC mismatch, 90+ DPD / write-off, >2 bank bounces in 6 months, or insufficient income/employment stability.",
+    "heading_path": ["6. Final Decision Matrix", "REJECTED"]
+  }
+]

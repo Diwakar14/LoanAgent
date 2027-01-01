@@ -31,7 +31,7 @@ erDiagram
         integer line_end
         jsonb metadata
         text embedding_model
-        vector_384 embedding
+        vector_512 embedding
         timestamptz created_at
     }
 ```
@@ -50,8 +50,8 @@ erDiagram
   `minimum-credit-score`.
 - `metadata` is for additional structured filters, not a replacement for
   fields that are routinely queried.
-- `search_tsv` is generated from the heading breadcrumb and chunk content.
-  Its GIN index supports PostgreSQL full-text search.
+- `search_tsv` is maintained by a PostgreSQL trigger from the heading
+  breadcrumb and chunk content. Its GIN index supports full-text search.
 - `embedding_model` records which model produced the vector. Use the same
   model and vector dimensions when embedding search queries.
 
@@ -61,20 +61,107 @@ erDiagram
 The partial unique index permits only one `active` version for a given path;
 mark the previous version `archived` before activating its replacement.
 
-The schema uses `vector(384)`, suitable for models that emit 384 dimensions,
-such as `all-MiniLM-L6-v2`. Change the dimension in `schema.sql` to match the
-model you actually choose. This table is designed for one embedding model at
-a time; re-embed the chunks when changing models.
+The schema uses `vector(512)` to match the currently selected embedding
+output. Change the dimension in `schema.sql` and `database.py` together if
+you switch to a model with a different output size. Re-embed chunks when
+changing models; vectors from different models or dimensions cannot be mixed.
+
+### Changing an existing database from 384 to 512 dimensions
+
+Updating `schema.sql` only affects tables created from that definition; it
+does not alter an existing table. Existing 384-dimensional vectors cannot be
+converted into 512-dimensional vectors by a cast or padding. They must be
+re-generated from each chunk's content using the 512-dimensional model.
+
+If the existing chunk rows are disposable, back up anything you need, then
+recreate `policy_chunks` from the updated schema. If the rows must be kept,
+use a migration: add a separate `vector(512)` column, re-embed and populate
+every row, then replace the old vector column and recreate its HNSW index.
+Do not switch the application to the new dimension until all stored vectors
+and the database column use it.
 
 The HNSW index supports cosine-distance search. For a very small collection,
 you can defer creating it; add it when approximate nearest-neighbor search is
 useful for your data volume. Heading and metadata indexes support filtered
 retrieval.
 
+## Plain Python models
+
+`model.py` defines `PolicyDocument` and `PolicyChunk` dataclasses that mirror
+the two tables. They are data containers only; they do not connect to
+PostgreSQL or perform inserts and queries. Use `psycopg` separately to persist
+or retrieve their fields.
+
+```python
+from model import PolicyChunk, PolicyDocument
+
+document = PolicyDocument(
+    source_path="data/01_loan_verification_guidelines.md",
+    title="Loan Verification Guidelines",
+    policy_version="v2026.2",
+    content_sha256="<64-character lowercase SHA-256 hex digest>",
+)
+
+chunk = PolicyChunk(
+    document_id=1,
+    chunk_key="minimum-credit-score",
+    content="Below 620: automatic rejection, subject to the documented exception.",
+    embedding_model="your-model-name",
+    embedding=[0.0] * 512,
+    heading_path=["Credit Score & Credit History Policy", "Minimum Credit Score"],
+)
+```
+
+Database-generated values such as IDs and timestamps can remain `None` on new
+objects; PostgreSQL supplies them when inserting rows. The trigger fills
+`search_tsv` from the chunk content and headings. To set a custom creation
+time, pass a timezone-aware `datetime` as `created_at`; the database helper
+uses `now()` when the value is `None`.
+
+## Using the database helper
+
+Apply `schema.sql` to your PostgreSQL database first, then set `DATABASE_URL`
+in the environment. The helper registers pgvector when opening a connection:
+
+```python
+from database import get_connection, insert_document, insert_chunk
+from model import PolicyChunk, PolicyDocument
+
+document = PolicyDocument(
+    source_path="data/01_loan_verification_guidelines.md",
+    title="Loan Verification Guidelines",
+    policy_version="v2026.2",
+    content_sha256="<64-character lowercase SHA-256 hex digest>",
+)
+
+with get_connection() as conn:
+    saved_document = insert_document(conn, document)
+    chunk = PolicyChunk(
+        document_id=saved_document.document_id,
+        chunk_key="minimum-credit-score",
+        content="The chunk text goes here.",
+        embedding_model="your-model-name",
+        embedding=[0.0] * 512,
+    )
+    saved_chunk = insert_chunk(conn, chunk)
+```
+
+`insert_chunk()` also accepts a sequence of chunks and returns the inserted
+objects in input order:
+
+```python
+with get_connection() as conn:
+    saved_chunks = insert_chunk(conn, chunks)
+```
+
+The connection context commits on success and rolls back if an operation raises
+an error. `search_similar()` performs vector search, and `search_full_text()`
+uses PostgreSQL full-text search; both return rows as dictionaries.
+
 ## Searching
 
-The examples below assume a `psycopg` connection named `conn`. Register the
-pgvector adapter once on that connection:
+For direct SQL queries, the examples below assume a `psycopg` connection named
+`conn`. Register the pgvector adapter once on that connection:
 
 ```python
 from pgvector import Vector
@@ -90,7 +177,7 @@ for the stored chunks. The database orders by cosine distance; smaller values
 are closer matches.
 
 ```python
-query_embedding = Vector([...])  # 384 floats from your embedding model
+query_embedding = Vector([...])  # 512 floats from your embedding model
 
 rows = conn.execute(
     """

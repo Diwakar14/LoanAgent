@@ -4,3 +4,5 @@ markdown
 pdfplumber
 beautifulsoup4
 pymupdf 
+dotenv
+llama-cpp-python

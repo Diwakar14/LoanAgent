@@ -1,5 +1,5 @@
 -- Policy-document storage and retrieval schema.
--- embedding is configured for 384-dimensional vectors; change this to match
+-- embedding is configured for 512-dimensional vectors; change this to match
 -- the embedding model used by both the indexing and search pipelines.
 
 CREATE EXTENSION IF NOT EXISTS vector;
@@ -28,18 +28,13 @@ CREATE TABLE policy_chunks (
     chunk_key text NOT NULL,
     content text NOT NULL,
     heading_path text[] NOT NULL DEFAULT '{}',
-    search_tsv tsvector GENERATED ALWAYS AS (
-        to_tsvector(
-            'simple'::regconfig,
-            array_to_string(heading_path, ' ') || ' ' || content
-        )
-    ) STORED,
+    search_tsv tsvector NOT NULL,
     line_start integer,
     line_end integer,
     metadata jsonb NOT NULL DEFAULT '{}'::jsonb
         CHECK (jsonb_typeof(metadata) = 'object'),
     embedding_model text NOT NULL,
-    embedding vector(384) NOT NULL,
+    embedding vector(512) NOT NULL,
     created_at timestamptz NOT NULL DEFAULT now(),
     UNIQUE (document_id, chunk_key),
     CHECK (
@@ -52,6 +47,26 @@ CREATE TABLE policy_chunks (
         )
     )
 );
+
+CREATE OR REPLACE FUNCTION update_policy_chunks_search_tsv()
+RETURNS trigger
+LANGUAGE plpgsql
+AS $$
+BEGIN
+    NEW.search_tsv := to_tsvector(
+        'simple'::regconfig,
+        array_to_string(NEW.heading_path, ' ') || ' ' || NEW.content
+    );
+    RETURN NEW;
+END;
+$$;
+
+DROP TRIGGER IF EXISTS policy_chunks_search_tsv_trigger ON policy_chunks;
+CREATE TRIGGER policy_chunks_search_tsv_trigger
+BEFORE INSERT OR UPDATE
+ON policy_chunks
+FOR EACH ROW
+EXECUTE FUNCTION update_policy_chunks_search_tsv();
 
 CREATE INDEX policy_chunks_document_id_idx
     ON policy_chunks (document_id);
@@ -67,5 +82,5 @@ CREATE INDEX policy_chunks_metadata_idx
 
 -- Add after there are enough chunks for approximate nearest-neighbor search
 -- to be useful. For a small collection, an exact scan is often simpler.
--- CREATE INDEX policy_chunks_embedding_hnsw_idx
---     ON policy_chunks USING hnsw (embedding vector_cosine_ops);
+CREATE INDEX policy_chunks_embedding_hnsw_idx
+    ON policy_chunks USING hnsw (embedding vector_cosine_ops);
